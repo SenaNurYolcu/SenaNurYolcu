@@ -8,3 +8,12 @@ Interested in data science, machine learning and quantum computing.</p>
 
 - [Hourly Temperature Forecasting](https://github.com/SenaNurYolcu/hourly-temperature-forecasting) — time series coursework
 - [Financial Statement Forecasting](https://github.com/SenaNurYolcu/financial-statement-forecasting) — team research project; variable research and regression analysis
+
+
+### Learning projects (private)
+
+- Quantum gates and Bell states — NumPy practice
+- Iris classification — introductory machine learning
+- Monte Carlo simulation — portfolio risk using synthetic data
+
+Study notebooks and guided exercises; work in progress.
